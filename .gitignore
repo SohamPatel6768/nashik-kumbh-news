@@ -1,0 +1,16 @@
+# Runtime data: saved headlines, settings and sync log. Recreated on first run.
+data/
+
+# Temp file written while saving state
+*.tmp
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

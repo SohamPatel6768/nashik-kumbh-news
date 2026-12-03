@@ -1,0 +1,19 @@
+; systemd unit for a Linux server.
+; Replace YOUR_USER and /opt/nashik-kumbh-news with your own values,
+; or use the one-step commands in README.md.
+[Unit]
+Description=Nashik Kumbh Mela News Sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/opt/nashik-kumbh-news
+ExecStart=/usr/bin/node /opt/nashik-kumbh-news/server.js
+Environment=PORT=3000
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
